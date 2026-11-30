@@ -1,11 +1,11 @@
 // import playwright module
-import { test, expect, Locator } from "@playwright/test";
+import { test, expect, Locator, FrameLocator } from "@playwright/test";
 
 
 
 test("Playwright with iFrames and Drag and Drop ", async ({ page }) => {
 
-  const iFrameParent = page.frameLocator(".demo-frame");
+  const iFrameParent : FrameLocator = page.frameLocator(".demo-frame");
 
   // now i can perform the actions within tbe iFrame by chaning page. with .iFrame
   const dragElement: Locator = iFrameParent.locator("#draggable");

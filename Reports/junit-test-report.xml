@@ -1,10 +1,11 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="4.408173">
-<testsuite name="d_Chapter 4/d_reportTypes.spec.ts" timestamp="2026-11-27T03:25:47.820Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="2.305" errors="0">
-<testcase name="Playwright Alert" classname="d_Chapter 4/d_reportTypes.spec.ts" time="2.305">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="5.562651">
+<testsuite name="d_Chapter 4/i_checkBoxRadio.spec.ts" timestamp="2026-11-30T21:53:00.080Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="2.651" errors="0">
+<testcase name="Playwright Loop Iteration " classname="d_Chapter 4/i_checkBoxRadio.spec.ts" time="2.651">
 <system-out>
-<![CDATA[alert Sample alert
+<![CDATA[
+[[ATTACHMENT|../test-results/d_Chapter 4-i_checkBoxRadio-Playwright-Loop-Iteration--Google-Chrome/video.webm]]
 
-[[ATTACHMENT|../test-results/d_Chapter 4-d_reportTypes-Playwright-Alert-Google-Chrome/trace.zip]]
+[[ATTACHMENT|../test-results/d_Chapter 4-i_checkBoxRadio-Playwright-Loop-Iteration--Google-Chrome/trace.zip]]
 ]]>
 </system-out>
 </testcase>
