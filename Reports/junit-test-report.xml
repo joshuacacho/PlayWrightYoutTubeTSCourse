@@ -1,6 +1,6 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="5.562651">
-<testsuite name="d_Chapter 4/i_checkBoxRadio.spec.ts" timestamp="2026-11-30T21:53:00.080Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="2.651" errors="0">
-<testcase name="Playwright Loop Iteration " classname="d_Chapter 4/i_checkBoxRadio.spec.ts" time="2.651">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="5.9709520000000005">
+<testsuite name="d_Chapter 4/i_checkBoxRadio.spec.ts" timestamp="2026-11-30T22:55:00.899Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="2.819" errors="0">
+<testcase name="Playwright Loop Iteration " classname="d_Chapter 4/i_checkBoxRadio.spec.ts" time="2.819">
 <system-out>
 <![CDATA[
 [[ATTACHMENT|../test-results/d_Chapter 4-i_checkBoxRadio-Playwright-Loop-Iteration--Google-Chrome/video.webm]]

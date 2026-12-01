@@ -42,6 +42,21 @@ test("Playwright Loop Iteration ", async ({ page }) => {
       await expect(fiveStarCB).toBeChecked();
    })
 
+    await test.step("Nested CheckBox ", async () => {
+      
+      // the getByRole("label". { name : 'New York'}) did not work
+      const twoStarCBNested : Locator = iFrame.locator("label", { hasText: "2 Double" });
+
+      //verify its not checked
+      await expect(twoStarCBNested).not.toBeChecked();
+      
+      //now check it
+      await twoStarCBNested.check();
+
+      //verify its checked
+      await expect(twoStarCBNested).toBeChecked();
+   })
+
    
    
 });
