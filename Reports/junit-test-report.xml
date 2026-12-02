@@ -1,11 +1,12 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="5.9709520000000005">
-<testsuite name="d_Chapter 4/i_checkBoxRadio.spec.ts" timestamp="2026-11-30T22:55:00.899Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="2.819" errors="0">
-<testcase name="Playwright Loop Iteration " classname="d_Chapter 4/i_checkBoxRadio.spec.ts" time="2.819">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="7.1216859999999995">
+<testsuite name="e_Chapter 5/b_dataDrivenTestingJSONFile.spec.ts" timestamp="2026-12-02T01:17:02.716Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="4.146" errors="0">
+<testcase name="Data Driven Testing using JSON File in Playwright " classname="e_Chapter 5/b_dataDrivenTestingJSONFile.spec.ts" time="4.146">
 <system-out>
-<![CDATA[
-[[ATTACHMENT|../test-results/d_Chapter 4-i_checkBoxRadio-Playwright-Loop-Iteration--Google-Chrome/video.webm]]
+<![CDATA[https://duckduckgo.com/?ia=web&origin=funnel_home_website&t=h_&we_feature_name=search-from-homepage&we_started_at=01-17-06_187&q=TypeScript+by+Testers+Talk
 
-[[ATTACHMENT|../test-results/d_Chapter 4-i_checkBoxRadio-Playwright-Loop-Iteration--Google-Chrome/trace.zip]]
+[[ATTACHMENT|../test-results/e_Chapter 5-b_dataDrivenTe-4f498-ng-JSON-File-in-Playwright--Google-Chrome/video.webm]]
+
+[[ATTACHMENT|../test-results/e_Chapter 5-b_dataDrivenTe-4f498-ng-JSON-File-in-Playwright--Google-Chrome/trace.zip]]
 ]]>
 </system-out>
 </testcase>

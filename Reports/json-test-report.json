@@ -4,7 +4,7 @@
       "/usr/local/bin/node",
       "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/node_modules/.bin/playwright",
       "test",
-      "tests/d_Chapter 4/i_checkBoxRadio.spec.ts"
+      "tests/e_Chapter 5/b_dataDrivenTestingJSONFile.spec.ts"
     ],
     "configFile": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/playwright.config.ts",
     "rootDir": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/tests",
@@ -122,13 +122,13 @@
   },
   "suites": [
     {
-      "title": "d_Chapter 4/i_checkBoxRadio.spec.ts",
-      "file": "d_Chapter 4/i_checkBoxRadio.spec.ts",
+      "title": "e_Chapter 5/b_dataDrivenTestingJSONFile.spec.ts",
+      "file": "e_Chapter 5/b_dataDrivenTestingJSONFile.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "Playwright Loop Iteration ",
+          "title": "Data Driven Testing using JSON File in Playwright ",
           "ok": true,
           "tags": [],
           "tests": [
@@ -143,41 +143,41 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2819,
+                  "duration": 4146,
                   "errors": [],
-                  "stdout": [],
+                  "stdout": [
+                    {
+                      "text": "https://duckduckgo.com/?ia=web&origin=funnel_home_website&t=h_&we_feature_name=search-from-homepage&we_started_at=01-17-06_187&q=TypeScript+by+Testers+Talk\n"
+                    }
+                  ],
                   "stderr": [],
                   "retry": 0,
                   "steps": [
                     {
-                      "title": "Navigate tojquery CheckBox Radio Button Test Page",
-                      "duration": 643
+                      "title": "Navigate to Google Test Page Using .env file",
+                      "duration": 787
                     },
                     {
-                      "title": "Check New York Radio Button",
-                      "duration": 296
+                      "title": "Fill in Test using QA testdata.json file",
+                      "duration": 754
                     },
                     {
-                      "title": "Check 5 Start CheckBox ",
-                      "duration": 111
-                    },
-                    {
-                      "title": "Nested CheckBox ",
-                      "duration": 122
+                      "title": "Validate URL contains Skill1",
+                      "duration": 6
                     }
                   ],
-                  "startTime": "2026-11-30T22:55:01.869Z",
+                  "startTime": "2026-12-02T01:17:03.530Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/d_Chapter 4-i_checkBoxRadio-Playwright-Loop-Iteration--Google-Chrome/video.webm"
+                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/e_Chapter 5-b_dataDrivenTe-4f498-ng-JSON-File-in-Playwright--Google-Chrome/video.webm"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/d_Chapter 4-i_checkBoxRadio-Playwright-Loop-Iteration--Google-Chrome/trace.zip"
+                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/e_Chapter 5-b_dataDrivenTe-4f498-ng-JSON-File-in-Playwright--Google-Chrome/trace.zip"
                     }
                   ]
                 }
@@ -185,9 +185,9 @@
               "status": "expected"
             }
           ],
-          "id": "4cca01a647fd288db50d-a50386993db397f094aa",
-          "file": "d_Chapter 4/i_checkBoxRadio.spec.ts",
-          "line": 5,
+          "id": "22384f7f5dca6cd3610e-a0aacb25f7b930e6e439",
+          "file": "e_Chapter 5/b_dataDrivenTestingJSONFile.spec.ts",
+          "line": 20,
           "column": 1
         }
       ]
@@ -195,8 +195,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-30T22:55:00.850Z",
-    "duration": 5970.952,
+    "startTime": "2026-12-02T01:17:02.665Z",
+    "duration": 7121.686,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,
