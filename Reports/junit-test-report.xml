@@ -1,12 +1,22 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="7.1216859999999995">
-<testsuite name="e_Chapter 5/b_dataDrivenTestingJSONFile.spec.ts" timestamp="2026-12-02T01:17:02.716Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="4.146" errors="0">
-<testcase name="Data Driven Testing using JSON File in Playwright " classname="e_Chapter 5/b_dataDrivenTestingJSONFile.spec.ts" time="4.146">
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="10.239892">
+<testsuite name="e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts" timestamp="2026-12-02T20:31:02.934Z" hostname="Google Chrome" tests="2" failures="0" skipped="0" time="6.657" errors="0">
+<testcase name="Data Driven Testing using CSV File in Playwright Cypress By Testers Talk " classname="e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts" time="3.178">
 <system-out>
-<![CDATA[https://duckduckgo.com/?ia=web&origin=funnel_home_website&t=h_&we_feature_name=search-from-homepage&we_started_at=01-17-06_187&q=TypeScript+by+Testers+Talk
+<![CDATA[Cypress By Testers Talk at DuckDuckGo
 
-[[ATTACHMENT|../test-results/e_Chapter 5-b_dataDrivenTe-4f498-ng-JSON-File-in-Playwright--Google-Chrome/video.webm]]
+[[ATTACHMENT|../test-results/e_Chapter 5-d_dataDrivenTe-32282-ht-Cypress-By-Testers-Talk--Google-Chrome/video.webm]]
 
-[[ATTACHMENT|../test-results/e_Chapter 5-b_dataDrivenTe-4f498-ng-JSON-File-in-Playwright--Google-Chrome/trace.zip]]
+[[ATTACHMENT|../test-results/e_Chapter 5-d_dataDrivenTe-32282-ht-Cypress-By-Testers-Talk--Google-Chrome/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Data Driven Testing using CSV File in Playwright API Testing By Testers Talk " classname="e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts" time="3.479">
+<system-out>
+<![CDATA[API Testing By Testers Talk at DuckDuckGo
+
+[[ATTACHMENT|../test-results/e_Chapter 5-d_dataDrivenTe-7a65f-PI-Testing-By-Testers-Talk--Google-Chrome/video.webm]]
+
+[[ATTACHMENT|../test-results/e_Chapter 5-d_dataDrivenTe-7a65f-PI-Testing-By-Testers-Talk--Google-Chrome/trace.zip]]
 ]]>
 </system-out>
 </testcase>

@@ -32,7 +32,7 @@ export default defineConfig({
   retries: process.env.CI ? 2 : 0, //0, // 2 time retry for CI, if local (our testing) second value (currently 0), set to 2  
   /* Opt out of parallel tests on CI. */
     // It tells Playwright to use 1 worker when running in a Continuous Integration (CI) environment, and to automatically choose the optimal number of parallel workers when running locally on your computer
-  workers: process.env.CI ? 1 : 2,  //undefined is default value for playwright to choose # of workers
+  workers: process.env.CI ? 1 : 1,  //undefined is default value for playwright to choose # of workers
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [
     ['html'],
