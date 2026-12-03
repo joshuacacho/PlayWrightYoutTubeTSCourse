@@ -4,7 +4,7 @@
       "/usr/local/bin/node",
       "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/node_modules/.bin/playwright",
       "test",
-      "tests/e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts"
+      "tests/e_Chapter 5/e_pageObjectModel.spec.ts"
     ],
     "configFile": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/playwright.config.ts",
     "rootDir": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/tests",
@@ -122,13 +122,13 @@
   },
   "suites": [
     {
-      "title": "e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts",
-      "file": "e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts",
+      "title": "e_Chapter 5/e_pageObjectModel.spec.ts",
+      "file": "e_Chapter 5/e_pageObjectModel.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "Data Driven Testing using CSV File in Playwright Cypress By Testers Talk ",
+          "title": "pageObjectModel with Duck Duck Go Search",
           "ok": true,
           "tags": [],
           "tests": [
@@ -143,41 +143,41 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3178,
+                  "duration": 20610,
                   "errors": [],
-                  "stdout": [
-                    {
-                      "text": "Cypress By Testers Talk at DuckDuckGo\n"
-                    }
-                  ],
+                  "stdout": [],
                   "stderr": [],
                   "retry": 0,
                   "steps": [
                     {
-                      "title": "Navigate to Google Test Page Using .env file",
-                      "duration": 835
+                      "title": "Navigate to DuckDuckGo Using .env file",
+                      "duration": 7512
                     },
                     {
-                      "title": "Fill in Test using QA testdata.json file",
-                      "duration": 414
+                      "title": "Fill in Search Box",
+                      "duration": 790
+                    },
+                    {
+                      "title": "Click On Playwright By Testers Talk Link",
+                      "duration": 4372
                     },
                     {
                       "title": "Validate Page Title",
-                      "duration": 81
+                      "duration": 4873
                     }
                   ],
-                  "startTime": "2026-12-02T20:31:03.850Z",
+                  "startTime": "2026-12-03T21:39:49.398Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/e_Chapter 5-d_dataDrivenTe-32282-ht-Cypress-By-Testers-Talk--Google-Chrome/video.webm"
+                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/e_Chapter 5-e_pageObjectMo-3e5fb-el-with-Duck-Duck-Go-Search-Google-Chrome/video.webm"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/e_Chapter 5-d_dataDrivenTe-32282-ht-Cypress-By-Testers-Talk--Google-Chrome/trace.zip"
+                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/e_Chapter 5-e_pageObjectMo-3e5fb-el-with-Duck-Duck-Go-Search-Google-Chrome/trace.zip"
                     }
                   ]
                 }
@@ -185,82 +185,19 @@
               "status": "expected"
             }
           ],
-          "id": "7da03d976fcd981d8e40-4c1b67bd2b30966525a5",
-          "file": "e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts",
-          "line": 14,
-          "column": 3
-        },
-        {
-          "title": "Data Driven Testing using CSV File in Playwright API Testing By Testers Talk ",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "Google Chrome",
-              "projectName": "Google Chrome",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 3479,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "API Testing By Testers Talk at DuckDuckGo\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "steps": [
-                    {
-                      "title": "Navigate to Google Test Page Using .env file",
-                      "duration": 934
-                    },
-                    {
-                      "title": "Fill in Test using QA testdata.json file",
-                      "duration": 612
-                    },
-                    {
-                      "title": "Validate Page Title",
-                      "duration": 123
-                    }
-                  ],
-                  "startTime": "2026-12-02T20:31:08.354Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/e_Chapter 5-d_dataDrivenTe-7a65f-PI-Testing-By-Testers-Talk--Google-Chrome/video.webm"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "/Users/cachomac/Documents/Udemy Courses/Playwright TypeScript YouTube Course/test-results/e_Chapter 5-d_dataDrivenTe-7a65f-PI-Testing-By-Testers-Talk--Google-Chrome/trace.zip"
-                    }
-                  ]
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "7da03d976fcd981d8e40-da915572c2db9303a6d3",
-          "file": "e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts",
-          "line": 14,
-          "column": 3
+          "id": "32c32db880dad1b08690-a90627467ea885a19e6f",
+          "file": "e_Chapter 5/e_pageObjectModel.spec.ts",
+          "line": 15,
+          "column": 1
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-02T20:31:02.702Z",
-    "duration": 10239.892,
-    "expected": 2,
+    "startTime": "2026-12-03T21:39:48.511Z",
+    "duration": 24254.165,
+    "expected": 1,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

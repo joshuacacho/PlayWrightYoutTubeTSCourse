@@ -11,7 +11,7 @@ const records = readExcelFile(filePath);
 
 for (const record of records) {
 
-  test(`Data Driven Testing using CSV File in Playwright ${record.Skill2} `, async ({ page }) => {
+  test(`Data Driven Testing using Excel File in Playwright ${record.Skill2} `, async ({ page }) => {
     // iFrame
     const searchBox: Locator = page.getByPlaceholder("Search privately");
     await test.step("Navigate to Google Test Page Using .env file", async () => {

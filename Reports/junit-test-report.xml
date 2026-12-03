@@ -1,22 +1,11 @@
-<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="10.239892">
-<testsuite name="e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts" timestamp="2026-12-02T20:31:02.934Z" hostname="Google Chrome" tests="2" failures="0" skipped="0" time="6.657" errors="0">
-<testcase name="Data Driven Testing using CSV File in Playwright Cypress By Testers Talk " classname="e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts" time="3.178">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="24.254165">
+<testsuite name="e_Chapter 5/e_pageObjectModel.spec.ts" timestamp="2026-12-03T21:39:48.560Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="20.61" errors="0">
+<testcase name="pageObjectModel with Duck Duck Go Search" classname="e_Chapter 5/e_pageObjectModel.spec.ts" time="20.61">
 <system-out>
-<![CDATA[Cypress By Testers Talk at DuckDuckGo
+<![CDATA[
+[[ATTACHMENT|../test-results/e_Chapter 5-e_pageObjectMo-3e5fb-el-with-Duck-Duck-Go-Search-Google-Chrome/video.webm]]
 
-[[ATTACHMENT|../test-results/e_Chapter 5-d_dataDrivenTe-32282-ht-Cypress-By-Testers-Talk--Google-Chrome/video.webm]]
-
-[[ATTACHMENT|../test-results/e_Chapter 5-d_dataDrivenTe-32282-ht-Cypress-By-Testers-Talk--Google-Chrome/trace.zip]]
-]]>
-</system-out>
-</testcase>
-<testcase name="Data Driven Testing using CSV File in Playwright API Testing By Testers Talk " classname="e_Chapter 5/d_dataDrivenTestingExcelFile.spec.ts" time="3.479">
-<system-out>
-<![CDATA[API Testing By Testers Talk at DuckDuckGo
-
-[[ATTACHMENT|../test-results/e_Chapter 5-d_dataDrivenTe-7a65f-PI-Testing-By-Testers-Talk--Google-Chrome/video.webm]]
-
-[[ATTACHMENT|../test-results/e_Chapter 5-d_dataDrivenTe-7a65f-PI-Testing-By-Testers-Talk--Google-Chrome/trace.zip]]
+[[ATTACHMENT|../test-results/e_Chapter 5-e_pageObjectMo-3e5fb-el-with-Duck-Duck-Go-Search-Google-Chrome/trace.zip]]
 ]]>
 </system-out>
 </testcase>
